@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia & Igor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cover">
+  <div class="eyebrow">um álbum, um convite</div>
+  <div class="names">Julia<span class="amp">&</span>Igor</div>
+  <div class="date-line">CURITIBA · DESDE SEMPRE</div>
+  <div class="enter-cue">toque para entrar</div>
+</div>
+
+<div id="stage">
+  <div class="stage-header">
+    <div class="eyebrow">nossos momentos</div>
+    <div class="names">Julia<span class="amp">&</span>Igor</div>
+  </div>
+
+  <div id="controls">
+    <div class="ctrl-btn" id="music-btn" title="música">♪</div>
+    <div class="ctrl-btn" id="pause-btn" title="pausar giro">❚❚</div>
+  </div>
+
+  <div id="fan-wrap">
+    <div id="fan"></div>
+  </div>
+</div>
+
+<div id="modal">
+  <div id="modal-close">✕</div>
+  <div class="modal-inner-wrap">
+    <div class="modal-card">
+      <div class="flip-inner" id="flip-inner">
+        <div class="card-face card-front">
+          <img id="modal-img" src="" alt="">
+          <div class="modal-caption" id="modal-caption"></div>
+        </div>
+        <div class="card-face card-back">
+          <div class="back-text" id="modal-message"></div>
+        </div>
+      </div>
+    </div>
+    <div class="ctrl-btn" id="flip-btn" title="virar">⟲</div>
+  </div>
+</div>
+
+<audio id="bg-music" loop>
+  <!-- Substitua pelo caminho da sua música: <source src="sua-musica.mp3" type="audio/mpeg"> -->
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
